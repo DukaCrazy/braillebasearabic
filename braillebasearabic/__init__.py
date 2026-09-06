@@ -6,7 +6,7 @@ class BrailleBaseArabic(BrailleBase):
         """
         """
         super().__init__()
-        self.setting_braille_rules_uppercase("⠨", "⠐") 
+        self.setting_braille_rules_uppercase("⠠","⠠⠠","⠠⠄") #2026/09/06
 
         #Alphabet Arabic
         self.append_braille_letter("ا", ["⠁"], 3) 
